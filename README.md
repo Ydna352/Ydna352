@@ -67,10 +67,4 @@
 
 ---
 
-## 📫 Conecta conmigo
-
-- GitHub: https://github.com/Ydna352  
-
----
-
 ⭐ *Siempre aprendiendo, siempre construyendo.*
