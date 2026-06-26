@@ -1,70 +1,71 @@
-# 👋 Hola, soy Andrea
+# 👋 Hi, I'm Andrea
 
-- 🎓 Estudiante de Tecnologías de la Información
-- 💻 Apasionada por el desarrollo de software, redes y mejora continua
-- 🌱 En constante aprendizaje sobre programación, usabilidad y metodologías ágiles
-
----
-
-## 🚀 Sobre mí
-
-- 💡 Me interesa entender cómo funcionan los sistemas más allá del código  
-- 🧠 Enfocada en desarrollo de software, redes y arquitectura de sistemas  
-- 👩‍🏫 Profesora de lógica de programación, fortaleciendo habilidades de enseñanza y comunicación técnica  
-- 🏆 Participante en competencias de programación competitiva  
-- 🎮 Disfruto los videojuegos y el arte digital como forma de creatividad  
-- 🌸 Me gusta aprender de manera práctica y aplicar lo que estudio en proyectos reales  
+* 🎓 Information Technology Student
+* 💻 Passionate about software development, networking, and continuous improvement
+* 🌱 Constantly learning about programming, usability, and agile methodologies
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## 🚀 About Me
 
-- 🐍 Python  
-- 💻 C / C++  
-- 🌐 Desarrollo web (HTML, CSS, bases de interacción)  
-- 🗄️ Bases de datos (modelado y gestión)  
-- 🔗 Git & GitHub  
-- 🌍 Redes (Cisco Packet Tracer, direccionamiento IP, VLSM)  
-- 📐 UML y modelado de sistemas  
-- ⚙️ Metodologías ágiles (Scrum, Kanban)  
+* 💡 I enjoy understanding how systems work beyond just writing code
+* 🧠 Focused on software development, computer networks, and software architecture
+* 👩‍🏫 Programming Logic Instructor, helping students develop problem-solving, communication, and technical skills
+* 🏆 Competitive programming participant
+* 🎮 I enjoy video games and digital art as creative outlets
+* 🌸 I love learning through hands-on experience and applying what I study to real-world projects
 
 ---
 
-## 📚 Experiencia
+## 🛠️ Technologies & Tools
 
-- 👩‍🏫 Profesora de lógica de programación en **Logiscool**  
-- 🧠 Mentoría a estudiantes en fundamentos de programación  
-- 🏆 Competidora en **ICPC (International Collegiate Programming Contest)**  
-  - 📍 Sede Puebla 2024: **Top 4**  
-  - 🌎 Ranking global: **Lugar 173**
-
----
-
-## 📖 Actualmente
-
-- Fortaleciendo lógica de programación y estructura de código  
-- Desarrollando proyectos enfocados en usabilidad y experiencia de usuario  
-- Aplicando metodologías ágiles en proyectos académicos  
-- Explorando el uso de IA como herramienta de apoyo en el desarrollo de software  
+* 🐍 Python
+* 💻 C / C++
+* 🌐 Web Development (HTML, CSS, JavaScript, PHP)
+* 🗄️ Databases (design and management)
+* 🔗 Git & GitHub
+* 🌍 Computer Networks (Cisco Packet Tracer, IP Addressing, VLSM)
+* 📐 UML & System Modeling
+* ⚙️ Agile Methodologies (Scrum, Kanban)
 
 ---
 
-## 🧩 Proyectos e intereses
+## 📚 Experience
 
-- 💼 Sistemas enfocados en gestión de datos y optimización de procesos  
-- 🌐 Desarrollo de aplicaciones web centradas en el usuario  
-- 🧪 Testing y calidad de software  
-- 📈 Mejora de procesos dentro del ciclo de vida del software  
+* 👩‍🏫 Programming Logic Instructor at **Logiscool**
+* 🧠 Mentor for students learning programming fundamentals
+* 🏆 Competitor in the **International Collegiate Programming Contest (ICPC)**
 
----
-
-## 🎯 Objetivos
-
-- Convertirme en una ingeniera de software sólida y versátil  
-- Participar en proyectos reales que generen impacto  
-- Integrar conocimientos en desarrollo, datos e inteligencia artificial  
-- Seguir creciendo tanto profesional como personalmente  
+  * 📍 Puebla Regional 2024: **Top 4**
+  * 🌎 Global Ranking: **173rd Place**
 
 ---
 
-⭐ *Siempre aprendiendo, siempre construyendo.*
+## 📖 Currently
+
+* Strengthening programming logic and code structure
+* Developing projects focused on usability and user experience
+* Applying agile methodologies in academic projects
+* Exploring the use of AI as a tool to support software development
+
+---
+
+## 🧩 Projects & Interests
+
+* 💼 Data management systems and process optimization
+* 🌐 User-centered web application development
+* 🧪 Software testing and quality assurance
+* 📈 Software process improvement throughout the software development lifecycle
+
+---
+
+## 🎯 Goals
+
+* Become a well-rounded and versatile Software Engineer
+* Contribute to impactful real-world projects
+* Combine expertise in software development, data, and artificial intelligence
+* Continue growing both professionally and personally
+
+---
+
+⭐ *Always learning. Always building.*
